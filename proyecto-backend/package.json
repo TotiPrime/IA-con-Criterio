@@ -1,0 +1,9 @@
+{
+  "name": "ia-con-criterio-backend",
+  "version": "3.0.0",
+  "type": "module",
+  "description": "API REST y lógica de negocio de IA con Criterio",
+  "scripts": {
+    "start": "node src/server.mjs"
+  }
+}

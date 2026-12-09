@@ -1,0 +1,9 @@
+{
+  "name": "ia-con-criterio-frontend",
+  "version": "3.0.0",
+  "type": "module",
+  "description": "Interfaz Web y Extensión de Chrome de IA con Criterio",
+  "scripts": {
+    "start": "node src/web-server.mjs"
+  }
+}

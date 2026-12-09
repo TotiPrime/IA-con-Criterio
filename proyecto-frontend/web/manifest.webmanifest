@@ -1,0 +1,11 @@
+{
+  "name": "IA con Criterio · Cuaderno",
+  "short_name": "IA Criterio",
+  "description": "Cuaderno de proyecto, asistente por reglas y juegos de lógica para estudiar con autonomía.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f5ed",
+  "theme_color": "#153c35",
+  "lang": "es-BO"
+}
